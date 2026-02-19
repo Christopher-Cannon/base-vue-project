@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+body,
+input,
+textarea,
+button {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.link {
+    color: blue;
+    font-weight: bold;
+}
